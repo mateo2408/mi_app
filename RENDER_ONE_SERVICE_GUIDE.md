@@ -20,8 +20,8 @@ Objetivo: publicar frontend Angular y backend Express en la misma URL usando un 
 1. Crea un Web Service (no crees Static Site separado).
 2. Conecta tu repositorio GitHub.
 3. Configura:
-   - Root Directory: `mi_app`
-   - Build Command: `npm install && npm run build`
+   - Root Directory: dejar vacío (la raíz del repositorio ya contiene la aplicación)
+   - Build Command: `npm ci --include=dev && npm run build`
    - Start Command: `npm run api`
 4. Variables de entorno:
    - `MONGODB_URI`
@@ -62,8 +62,8 @@ Solución:
 Causa: el backend intenta servir Angular pero no existe build.
 
 Solución:
-- Verifica Build Command: `npm install && npm run build`.
-- Confirma que Render no cambió el Root Directory.
+- Verifica Build Command: `npm ci --include=dev && npm run build`.
+- Confirma que Root Directory esté vacío para usar la raíz del repositorio.
 
 ### 3) Error interno del servidor en API
 

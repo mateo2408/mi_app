@@ -47,8 +47,8 @@ Referencia: revisa `.env.example`.
 
 Servicio tipo Web Service:
 
-- Root Directory: `mi_app`
-- Build Command: `npm install && npm run build`
+- Root Directory: dejar vacío (la raíz del repositorio ya contiene la aplicación)
+- Build Command: `npm ci --include=dev && npm run build`
 - Start Command: `npm run api`
 
 Render asigna `PORT` automaticamente.

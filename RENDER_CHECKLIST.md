@@ -5,7 +5,7 @@ Usa esta lista para publicar la app con MongoDB Atlas en Render sin romper la ar
 ## 1. Preparación del repositorio
 
 - [ ] Confirmar que el código está en GitHub y actualizado.
-- [ ] Verificar que el root del proyecto en Render será `mi_app`.
+- [ ] Verificar que Root Directory esté vacío: el repositorio ya tiene la aplicación en su raíz.
 - [ ] Confirmar que el archivo `render.yaml` existe y está actualizado.
 - [ ] Confirmar que el build local funciona: `npm run build`.
 
@@ -23,8 +23,8 @@ Usa esta lista para publicar la app con MongoDB Atlas en Render sin romper la ar
 
 - [ ] Crear servicio tipo Web Service.
 - [ ] Conectar repositorio GitHub correcto.
-- [ ] Configurar Root Directory: `mi_app`.
-- [ ] Configurar Build Command: `npm install && npm run build`.
+- [ ] Dejar Root Directory vacío.
+- [ ] Configurar Build Command: `npm ci --include=dev && npm run build`.
 - [ ] Configurar Start Command: `npm run api`.
 - [ ] Confirmar que `PORT` lo gestione Render automáticamente.
 
